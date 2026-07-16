@@ -1,1 +1,1 @@
-print("Tell me about commit")
+print("Tell me about Pull")
